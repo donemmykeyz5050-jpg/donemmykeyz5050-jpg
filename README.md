@@ -25,7 +25,11 @@ I'm an aspiring Data Analyst passionate about transforming raw data into meaning
   
 
 ### 📂 Featured Projects
-Check out my data analytics projects and practical work in my repositories.
+### 📊 My Data Analytics Portfolio
+
+Explore my practical projects in Excel, SQL Server and Power BI.
+
+👉 [View My Projects on GitHub](https://github.com/donemmykeyz5050-jpg/Data-analytics-portfolio)
 
 [My Data Analytics Portfolio](https://github.com/donemmykeyz5050-jpg/Data-analytics-portfolio)
 
