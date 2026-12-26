@@ -12,11 +12,17 @@ I'm an aspiring Data Analyst passionate about transforming raw data into meaning
 - 🔍 Passionate about discovering trends and solving business problems through data.
 - 🚀 Building practical projects to strengthen my analytical skills and grow as a Data Analyst.
 
-### 🛠️ Technical Skills
-- **Microsoft Excel:** Data cleaning, analysis and visualization.
-- **SQL:** Data querying, filtering and manipulation.
-- **Power BI:** Data modelling, DAX and interactive dashboards.
+### 🛠️ Languages and Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=excel,mysql,python,powerbi" />
+</p>
+
+- **Excel:** Data cleaning, Pivot Tables and analysis.
+- **SQL:** Data querying and data manipulation.
+- **Power BI:** Data modelling, DAX and dashboards.
 - **Python:** Data analysis and manipulation.
+  
 
 ### 📂 Featured Projects
 Check out my data analytics projects and practical work in my repositories.
