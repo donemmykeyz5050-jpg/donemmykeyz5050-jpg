@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Daniel Emmanuel 👋
 
-<!--
-**donemmykeyz5050-jpg/donemmykeyz5050-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Excel | SQL | Power BI | Python
 
-Here are some ideas to get you started:
+Welcome to my GitHub portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support informed business decisions.
+
+### 👨‍💻 About Me
+- 📊 Skilled in Excel, SQL, Power BI and Python.
+- 📈 Interested in data cleaning, analysis, visualization and reporting.
+- 🔍 Passionate about discovering trends and solving business problems through data.
+- 🚀 Building practical projects to strengthen my analytical skills and grow as a Data Analyst.
+
+### 🛠️ Technical Skills
+- **Microsoft Excel:** Data cleaning, analysis and visualization.
+- **SQL:** Data querying, filtering and manipulation.
+- **Power BI:** Data modelling, DAX and interactive dashboards.
+- **Python:** Data analysis and manipulation.
+
+### 📂 Featured Projects
+Check out my data analytics projects and practical work in my repositories.
+
+[My Data Analytics Portfolio](https://github.com/donemmykeyz5050-jpg/Data-analytics-portfolio)
+
+### 🎯 Career Goal
+To grow into a professional Data Analyst, using data-driven insights to solve real-world business challenges.
+
+Thanks for visiting my profile!
+
+
 - ⚡ Fun fact: ...
 -->
