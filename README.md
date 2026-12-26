@@ -1,3 +1,4 @@
+![Daniel Emmanuel - Data Analyst](github-banner.png)
 # Hi, I'm Daniel Emmanuel 👋
 
 ### Data Analyst | Excel | SQL | Power BI | Python
