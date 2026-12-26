@@ -37,6 +37,10 @@ Thanks for visiting my profile!
 
 - **LinkedIn:** [Daniel Emmanuel](https://www.linkedin.com/in/emmanuel-daniels-455448207/)
 
+### 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=donemmykeyz5050-jpg&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=donemmykeyz5050-jpg&layout=compact&theme=tokyonight)
 - ⚡ Fun fact: ...
 -->
