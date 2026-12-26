@@ -27,6 +27,9 @@ Check out my data analytics projects and practical work in my repositories.
 To grow into a professional Data Analyst, using data-driven insights to solve real-world business challenges.
 
 Thanks for visiting my profile!
+### 🤝 Connect With Me
+
+- **LinkedIn:** [Daniel Emmanuel](https://www.linkedin.com/in/emmanuel-daniels-455448207/)
 
 
 - ⚡ Fun fact: ...
